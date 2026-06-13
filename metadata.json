@@ -1,0 +1,6 @@
+{
+  "name": "Care Map",
+  "description": "A responsive health data and GPS locator for patients, pharmacies, and clinics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

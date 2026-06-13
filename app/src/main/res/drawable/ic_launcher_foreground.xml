@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer glowing circle to elevate style -->
+    <path
+        android:fillColor="#3182CE"
+        android:pathData="M54,14 C76.09,14 94,31.91 94,54 C94,76.09 76.09,94 54,94 C31.91,94 14,76.09 14,54 C14,31.91 31.91,14 54,14 Z"
+        android:strokeAlpha="0.2"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4" />
+        
+    <!-- Map Pointing Pin Silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 C43.5,26 35,34.5 35,45 C35,59.3 54,81 54,81 C54,81 73,59.3 73,45 C73,34.5 64.5,26 54,26 Z" />
+        
+    <!-- Red Cross on White Pin for Medical/Clinic visual mapping -->
+    <path
+        android:fillColor="#E53E3E"
+        android:pathData="M51,36 h6 v18 h-6 z" />
+    <path
+        android:fillColor="#E53E3E"
+        android:pathData="M45,42 h18 v6 h-18 z" />
+</vector>
